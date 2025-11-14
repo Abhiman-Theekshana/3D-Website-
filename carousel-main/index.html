@@ -5,60 +5,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-
     <header>
-        <div>LUNDEV</div>
-        <nav>
-            <ul>
-                <li>HOME</li>
-                <li>CONTACT</li>
-                <li>INFO</li>
-            </ul>
+        <a href="#">
+            <img src="img/logo.png" alt="logo" class="logo" />
+        </a>
+
+        <!-- Added hamburger menu checkbox for mobile responsiveness -->
+        <input type="checkbox" id="check">
+        <label for="check" class="icons">
+            <i class="fas fa-bars" id="menu-icon"></i>
+            <i class="fas fa-times" id="close-icon"></i>
+        </label>
+
+        <!-- Updated navbar with separated liquid buttons and active state handling -->
+        <nav class="navbar">
+            <a href="#" class="nav-button active" data-index="0">
+                <span>Home</span>
+                <div class="liquid"></div>
+            </a>
+            <a href="#" class="nav-button" data-index="1">
+                <span>Plan Your Visit</span>
+                <div class="liquid"></div>
+            </a>
+            <a href="#" class="nav-button" data-index="2">
+                <span>Magical Places</span>
+                <div class="liquid"></div>
+            </a>
+            <a href="#" class="nav-button" data-index="3">
+                <span>Contact</span>
+                <div class="liquid"></div>
+            </a>
         </nav>
     </header>
 
-  <div class="carousel">
-    <div class="list">
-        <div class="item active" style="--background: url('img/orange.jpg')">
-            <div class="content">Strawberry</div>
-            <img src="img/fruit_strawberry.png" class="fruit">
-        </div>
-  
-        <div class="item" style="--background: url('img/pinapple_p.jpg')">
-            <div class="content">Avocado</div>
-            <img src="img/fruit_avocado.png" class="fruit">
+    <div class="carousel">
+        <div class="list">
+            <div class="item active" style="--background: url('img/orange.jpg')">
+                <div class="content">Strawberry</div>
+                <img src="img/fruit_strawberry.png" class="fruit">
+            </div>
+
+            <div class="item" style="--background: url('img/pinapple_p.jpg')">
+                <div class="content">Avocado</div>
+                <img src="img/fruit_avocado.png" class="fruit">
+            </div>
+
+            <div class="item" style="--background: url('img/green.jpg')">
+                <div class="content">Orange</div>
+                <img src="img/fruit_orange.png" class="fruit">
+            </div>
+
+            <div class="item" style="--background: url('img/red_y.jpg')">
+                <div class="content">Blueberry</div>
+                <img src="img/fruit_strawberry.png" class="fruit">
+            </div>
+
+            <div class="item" style="--background: url('img/rw.jpg')">
+                <div class="content">Lemon</div>
+                <img src="img/fruit_orange.png" class="fruit">
+            </div>
         </div>
 
-        <div class="item" style="--background: url('img/green.jpg')">
-            <div class="content">Orange</div>
-            <img src="img/fruit_orange.png" class="fruit">
-        </div>
-
-        <div class="item" style="--background: url('img/red_y.jpg')">
-            <div class="content">Blueberry</div>
-            <img src="img/fruit_strawberry.png" class="fruit">
-        </div>
-
-        <div class="item" style="--background: url('img/green.jpg')">
-            <div class="content">Lemon</div>
-            <img src="img/fruit_orange.png" class="fruit">
+        <div class="leaves"></div>
+        <div class="mockup"></div>
+        <div class="shadow"></div>
+        <div class="arrow">
+            <button id="prev"> < </button>
+            <button id="next">></button>
         </div>
     </div>
-
-    <div class="leaves"></div>
-    <div class="mockup"></div>
-    <div class="shadow"></div>
-    <div class="arrow">
-        <button id="prev"> < </button>
-        <button id="next">></button>
-    </div>
-    </div>
-
 
     <script src="app.js"></script>
 </body>
